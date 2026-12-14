@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.4.0 (2026-12-14)
+
 - `implement-experiment`: for neural networks it now loads `debug-training` and runs its sequence step by step, with the evidence for each step, before the first full training and before any tuning. Until now the user had to ask for it.
 
 ## 0.3.1 (2026-12-14)
