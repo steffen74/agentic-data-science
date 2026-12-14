@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- `implement-experiment`: for neural networks it now loads `debug-training` and runs its sequence step by step, with the evidence for each step, before the first full training and before any tuning. Until now the user had to ask for it.
+
 ## 0.3.1 (2026-12-14)
 
 - `implement-experiment`: each card's code lives in a folder of its own and never imports code from another card; a card that builds on an earlier one starts as a copy of its folder. A shared helper module let a later card silently change an earlier card's result.
