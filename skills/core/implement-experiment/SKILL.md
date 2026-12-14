@@ -16,6 +16,8 @@ Write the card’s new checks before the code they protect, and run them: they m
 
 Make the one change the card describes, nothing else. Follow the data decisions in `DECISIONS.md`; if the card seems to require a new data decision, stop and ask.
 
+The card's code lives in a folder of its own (notebook, helper code, outputs), unless `AGENTS.md` sets another layout. It never imports code from another card's folder: a card that builds on an earlier one starts as a copy of that folder, so a finished card keeps its result whatever later cards change. Only shared steps (data preparation, checks) live outside the card folders.
+
 Run the check command regularly while you work and the full pipeline once at the end.
 
 ## 3. Evaluate

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- `implement-experiment`: each card's code lives in a folder of its own and never imports code from another card; a card that builds on an earlier one starts as a copy of its folder. A shared helper module let a later card silently change an earlier card's result.
+
 ## 0.3.0 (2026-12-14)
 
 - `to-experiments`: the decision-rule example in the card template no longer sets a fixed 1-point threshold. A model that gives the same result every run adopts on any improvement with a segment guard; a model with random training compares the mean over three seeds against the spread, as in `training-protocol`. A fixed point threshold threw away small real gains and was smaller than the seed noise of a network.
