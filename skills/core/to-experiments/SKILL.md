@@ -40,7 +40,7 @@ What we expect and why.
 The one thing this card changes compared with the previous best.
 
 ## Decision rule
-Adopt if … on validation data (e.g. MAPE at least 1 point lower than the current best, no segment worse by more than 2 points). Otherwise reject.
+Adopt if … on validation data. A model that gives the same result every run: e.g. MAPE lower than the current best, no segment worse by more than 2 points. A model with random training (a neural network): e.g. the mean MAPE over three seeds lower than the current best by more than the spread between the seeds. Otherwise reject.
 
 ## Checks
 Existing checks that must stay green; new checks this card adds.

@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- `to-experiments`: the decision-rule example in the card template no longer sets a fixed 1-point threshold. A model that gives the same result every run adopts on any improvement with a segment guard; a model with random training compares the mean over three seeds against the spread, as in `training-protocol`. A fixed point threshold threw away small real gains and was smaller than the seed noise of a network.
 - New skill `/show-canvas`: renders `CANVAS.md` as an HTML page laid out like the printed canvas (`scripts/render_canvas.py`, standard library only). Empty blocks are marked as not decided or not drafted; with `DECISIONS.md`, each block shows its decisions and those newer than the canvas version. `live` re-renders on every change. The same script as in Agentic Course Creation.
 
 ## 0.2.1 (2026-11-05)
