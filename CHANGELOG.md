@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.3.1 (2026-12-14)
+
 - `implement-experiment`: each card's code lives in a folder of its own and never imports code from another card; a card that builds on an earlier one starts as a copy of its folder. A shared helper module let a later card silently change an earlier card's result.
 
 ## 0.3.0 (2026-12-14)
